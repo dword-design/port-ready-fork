@@ -1,6 +1,6 @@
 {
   "name": "@dword-design/port-ready-fork",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Promise to wait until a port is ready to accept connection.",
   "scripts": {
     "lint": "eslint --ext js,md .",
